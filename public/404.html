@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found · marchfirstlabs</title>
+    <script>
+      // GitHub Pages serves this file for every unknown path. Deep links into the
+      // eye2ml app (/eye2data/dashboard, /eye2data/v/<id>, …) are handed back to the
+      // app: remember the path, go to the app root, the app restores it on boot.
+      (function () {
+        var p = location.pathname;
+        if (p.indexOf('/eye2data/') === 0 && p !== '/eye2data/') {
+          try { sessionStorage.setItem('eye2ml:redirect', p + location.search + location.hash); } catch (e) {}
+          location.replace('/eye2data/');
+        }
+      })();
+    </script>
+    <style>
+      body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+             font-family: 'DM Sans', system-ui, sans-serif; background: #fff; color: #000; }
+      main { text-align: center; padding: 24px; }
+      p { color: #5f6368; }
+      a { color: #000; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Page not found</h1>
+      <p>The address does not exist on marchfirstlabs.com.</p>
+      <p><a href="/">Home</a> · <a href="/eye2data/">eye2ml</a></p>
+    </main>
+  </body>
+</html>
