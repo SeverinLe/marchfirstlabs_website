@@ -1,3 +1,33 @@
+/* Fonts are served from this site, not from Google: a request to fonts.googleapis.com
+   would send each visitor's IP address to Google (GDPR; LG München I, 3 O 17493/20).
+   Google Sans Flex (OFL 1.1), latin + latin-ext. Material Symbols Rounded (Apache 2.0),
+   cut down to the icons in use. Google Symbols may not be self-hosted (Google's restricted
+   licence), so Material Symbols replaces it. A new icon needs a new subset: fetch
+   fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@40..48,300,0..1,0&icon_names=<all icons, sorted>
+   and download the woff2 it names. */
+@font-face {
+  font-family: 'Google Sans Flex'; font-style: oblique 0deg 10deg; font-weight: 400 500;
+  font-stretch: 25% 150%; font-display: swap;
+  src: url(/fonts/google-sans-flex-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Google Sans Flex'; font-style: oblique 0deg 10deg; font-weight: 400 500;
+  font-stretch: 25% 150%; font-display: swap;
+  src: url(/fonts/google-sans-flex-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Material Symbols Rounded'; font-style: normal; font-weight: 300; font-display: block;
+  src: url(/fonts/material-symbols-rounded.woff2) format('woff2');
+}
+.google-symbols {
+  font-family: 'Material Symbols Rounded'; font-weight: normal; font-style: normal; font-size: 24px;
+  line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block;
+  white-space: nowrap; word-wrap: normal; direction: ltr; font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
 :root {
   --color-black: #000000;
   --color-white: #FFFFFF;
